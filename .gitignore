@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Environment
+.env
+.venv/
+venv/
+
+# API tokens
+*token*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+session_log.csv
+responses_log.csv
+
+# Jupyter
+.ipynb_checkpoints/
